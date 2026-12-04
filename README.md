@@ -1,12 +1,10 @@
 ## Sora（sora16bit）
 
-AIと一緒に作るエンジニアです。[Cielfe](https://cielfe.com) で、士業事務所と不動産会社のくり返し作業を、1業務ずつAIに任せられる形にしています。
-個人開発は80個以上（公開サービス・試作・実験。多くは非公開）。Claude Code と Codex を毎日使っています。
-
-I build with Claude Code and Codex. At Cielfe, I automate repetitive office work for small accounting/labor offices and real-estate firms, one task at a time.
+AIエンジニアです。小さな会社やお店のくり返しの事務作業を、1つずつAIに任せられる形にする [Cielfe](https://cielfe.com) を準備しています。
+個人開発は80個以上（公開しているサービス、試作、実験。多くは非公開）。開発には Claude Code と Codex を使っています。
 
 ### いま取り組んでいること
-- 形がばらばらの書類（物件の概要、勤怠、顧問先の資料）を、決まった形の表に整える自動化
+- 形がばらばらの書類やデータを、決まった形の表に整える自動化
 - 外のAIに送る前に、名前・電話番号・メールアドレスを伏せる仕組み
 - 小さな会社が、今使っている道具（Google、Excel、LINE）のまま使える形にすること
 
