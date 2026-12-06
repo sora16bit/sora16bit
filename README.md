@@ -1,12 +1,11 @@
 ## Sora（sora16bit）
 
-AIエンジニアです。小さな会社やお店のくり返しの事務作業を、1つずつAIに任せられる形にする [Cielfe](https://cielfe.com) を準備しています。
+AIエンジニアです。AIで、くり返しの作業を1つずつ自動化する道具を作っています。
 個人開発は80個以上（公開しているサービス、試作、実験。多くは非公開）。開発には Claude Code と Codex を使っています。
 
 ### いま取り組んでいること
 - 形がばらばらの書類やデータを、決まった形の表に整える自動化
 - 外のAIに送る前に、名前・電話番号・メールアドレスを伏せる仕組み
-- 小さな会社が、今使っている道具（Google、Excel、LINE）のまま使える形にすること
 
 ### 公開しているもの
 
@@ -22,4 +21,4 @@ AIエンジニアです。小さな会社やお店のくり返しの事務作業
 TypeScript · React · Next.js · Python · Node.js · Vercel · OpenAI API · Claude Code · Codex
 
 ### 連絡
-仕事の相談：[cielfe.com](https://cielfe.com) ／ X：[@sora16bit](https://x.com/sora16bit)
+サイト：[sora16bit.com](https://sora16bit.com) ／ X：[@sora16bit](https://x.com/sora16bit)
